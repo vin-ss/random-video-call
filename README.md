@@ -53,7 +53,7 @@ Before you begin, ensure you have the following:
 
 4.  **Firebase Configuration**
     Ensure you have configured your app with Firebase. If not, use the FlutterFire CLI:
-    ```bash
+    ```bashadd
     flutterfire configure
     ```
     This will generate the necessary `firebase_options.dart` file.
@@ -64,7 +64,7 @@ Before you begin, ensure you have the following:
     ```bash
     flutter run
     ```
-
+pa
 2.  **Start Matching**
     -   Grant the necessary Camera and Microphone permissions.
     -   Once matched, the video call will start automatically.
