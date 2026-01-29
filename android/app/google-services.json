@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "507578136796",
+    "project_id": "random-vid-caller",
+    "storage_bucket": "random-vid-caller.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:507578136796:android:f83eb4855e385912af5c19",
+        "android_client_info": {
+          "package_name": "com.example.random_vid_caller"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtVkQiF9lhAw31iTd8kqyhLGGEeA6g6_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
